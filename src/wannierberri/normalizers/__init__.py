@@ -8,7 +8,11 @@ class WannierBerriNormalizerEntryPoint(NormalizerEntryPoint):
     def load(self):
         from wannierberri.normalizers.normalizer import WannierBerriNormalizer
 
+<<<<<<< ours
         return WannierBerriNormalizer(**self.dict())
+=======
+        return NewNormalizer(**self.model_dump())
+>>>>>>> theirs
 
 
 normalizer_entry_point = WannierBerriNormalizerEntryPoint(
